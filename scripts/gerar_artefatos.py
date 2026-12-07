@@ -200,8 +200,9 @@ def slides_content() -> list[tuple[str, str, list[dict]]]:
         ("Validação", "Evidências dos testes automatizados", [
             {"box": (64, 205, 540, 360), "heading": "EXECUÇÃO", "lines": ["GitHub Actions • .NET 10", "dotnet test EstoquePedidos.sln", "5 aprovados  •  0 falhos  •  0 ignorados", "Relatório TRX disponível na execução do workflow"]},
             {"box": (676, 205, 540, 360), "heading": "CENÁRIOS COBERTOS", "lines": ["Sem token em rota protegida → 401", "Criação/leitura autenticada → 201 / 200", "SKU repetido → 409", "Pedido de outro usuário → 403", "Estoque insuficiente preserva saldo → 409"]},
-            {"box": (64, 572, 1152, 84), "heading": "GitHub → Actions → Testes Automatizados", "heading_size": 1500,
-             "lines": [("Os testes HTTP usam API em memória com SQLite; a regra de estoque também é testada no domínio.", 1150, MUTED, False)]},
+            {"box": (64, 572, 1152, 84), "heading": "EXECUÇÃO #4  •  TODOS OS TESTES APROVADOS", "heading_size": 1500,
+             "lines": [("Evidência: github.com/luizgtw-exe/Projeto/actions/runs/47738613036", 1100, MUTED, False),
+                       ("Relatório TRX anexado à execução do workflow.", 1100, MUTED, False)]},
         ]),
     ]
 

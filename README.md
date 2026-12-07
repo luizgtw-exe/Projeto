@@ -1,5 +1,7 @@
 # API de Controle de Estoque e Pedidos
 
+![Testes automatizados](https://github.com/luizgtw-exe/Projeto/actions/workflows/testes.yml/badge.svg?branch=main)
+
 Projeto da Equipe 03 para o Trabalho Final de Desenvolvimento Back-end — Unidade Didática VI.
 
 **Integrantes:** Luiz Gato, Gerson Fujimoto, João Pedro e Ana Julia.
@@ -80,6 +82,6 @@ entrega/                 Comparativo, questões e slides
 - Artefato 1: [`docs/proposta-projeto-backend.md`](docs/proposta-projeto-backend.md), com os quatro nomes informados pelo grupo.
 - Artefato 2: este repositório, a coleção Postman e os testes.
 - Artefato 3: [`entrega/Artefato-3-Comparativo-e-Questoes.docx`](entrega/Artefato-3-Comparativo-e-Questoes.docx), com versão Markdown editável ao lado.
-- Artefato 4: [`entrega/Artefato-4-Slides.pptx`](entrega/Artefato-4-Slides.pptx), 9 slides.
+- Artefato 4: [`entrega/Artefato-4-Slides.pptx`](entrega/Artefato-4-Slides.pptx), 10 slides com evidência da execução de testes no GitHub Actions.
 
 O PDF prevê o sorteio de dois apresentadores. Todos os integrantes devem conhecer a arquitetura, o banco de dados, as rotas e as regras do projeto.
