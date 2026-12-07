@@ -83,7 +83,7 @@ Chamadas protegidas enviam `Authorization: Bearer <token>`. O JWT valida emissor
 
 ## 5. Plano de Execução e Cronograma
 
-1. **Setup e modelagem:** criar solução ASP.NET Core, definir entidades e relações, configurar SQLite e preencher esta proposta.
+1. **Setup e modelagem:** criar solução ASP.NET Core, definir entidades e relações, configurar SQLite e documentar a proposta do projeto.
 2. **CRUD e persistência:** implementar repositórios, serviços e rotas de produto; validar unicidade e estoque.
 3. **Segurança JWT e testes:** criar registro/login, hashing PBKDF2, filtros JWT, pedidos transacionais e testes xUnit.
 4. **Documentação e entrega:** finalizar README, coleção Postman, comparativo com Node.js, cinco questões comentadas e apresentação.
