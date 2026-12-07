@@ -1,6 +1,8 @@
 using System.Net;
 using System.Net.Http.Headers;
 using System.Net.Http.Json;
+using System.Text.Json;
+using System.Text.Json.Serialization;
 using EstoquePedidos.Application.Contracts;
 using Xunit;
 
@@ -8,6 +10,11 @@ namespace EstoquePedidos.Api.Tests;
 
 public sealed class ProductApiTests
 {
+    private static readonly JsonSerializerOptions ApiJsonOptions = new(JsonSerializerDefaults.Web)
+    {
+        Converters = { new JsonStringEnumConverter() }
+    };
+
     [Fact]
     public async Task CreateProduct_WithoutToken_ReturnsUnauthorized()
     {
@@ -65,7 +72,7 @@ public sealed class ProductApiTests
             items = new[] { new { productId = product.Id, quantity = 1 } }
         });
         Assert.Equal(HttpStatusCode.Created, orderResponse.StatusCode);
-        var order = await orderResponse.Content.ReadFromJsonAsync<OrderResponse>();
+        var order = await orderResponse.Content.ReadFromJsonAsync<OrderResponse>(ApiJsonOptions);
         Assert.NotNull(order);
 
         await AuthenticateAsync(client);
