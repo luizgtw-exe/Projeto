@@ -6,7 +6,6 @@
 - Gerson Fujimoto
 - João Pedro
 - Ana Julia
-- [5º integrante — confirmar]
 - **Stack escolhida:** C# 14 + ASP.NET Core 10 + NuGet + Entity Framework Core 10 + SQLite + xUnit.
 
 ## Resumo Executivo

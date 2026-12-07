@@ -2,7 +2,7 @@
   "info": {
     "_postman_id": "d7193026-a4cb-481f-88d3-472786c68a06",
     "name": "API Estoque e Pedidos - Equipe 03",
-    "description": "Coleção de demonstração. Registre um usuário, defina {{token}} com accessToken e execute o fluxo de produto e pedido.",
+    "description": "Coleção de demonstração. Registre um usuário ou faça login; os scripts salvam o token e os IDs para o fluxo de produto e pedido.",
     "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
   },
   "variable": [
@@ -12,7 +12,7 @@
     },
     {
       "key": "token",
-      "value": "COLE_AQUI_O_ACCESS_TOKEN"
+      "value": ""
     },
     {
       "key": "productId",

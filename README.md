@@ -75,9 +75,9 @@ entrega/                 Comparativo, questões e slides
 
 ## Entregáveis do grupo
 
-- Artefato 1: [`docs/proposta-projeto-backend.md`](docs/proposta-projeto-backend.md). Completar os nomes dos cinco integrantes.
+- Artefato 1: [`docs/proposta-projeto-backend.md`](docs/proposta-projeto-backend.md), com os quatro nomes informados pelo grupo.
 - Artefato 2: este repositório, a coleção Postman e os testes.
 - Artefato 3: [`entrega/Artefato-3-Comparativo-e-Questoes.docx`](entrega/Artefato-3-Comparativo-e-Questoes.docx), com versão Markdown editável ao lado.
 - Artefato 4: [`entrega/Artefato-4-Slides.pptx`](entrega/Artefato-4-Slides.pptx), 9 slides.
 
-O PDF pede que dois integrantes sejam sorteados para apresentar. A organização dos slides propõe uma divisão entre explicação de arquitetura e demonstração, mas todos os integrantes devem conhecer e contribuir com o código e os testes.
+O PDF prevê o sorteio de dois apresentadores. Todos os integrantes devem conhecer a arquitetura, o banco de dados, as rotas e as regras do projeto.
