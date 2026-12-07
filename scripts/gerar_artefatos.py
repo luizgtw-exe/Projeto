@@ -119,7 +119,7 @@ def rect_shape(shape_id: int, name: str, x: int, y: int, w: int, h: int,
             f'<a:solidFill><a:srgbClr val="{fill}"/></a:solidFill><a:ln w="0"><a:noFill/></a:ln></p:spPr></p:sp>')
 
 
-def make_slide_xml(index: int, section: str, title: str, cards: list[dict], foot: str = "Equipe 03  •  Trabalho Final Backend  •  C# / ASP.NET Core") -> str:
+def make_slide_xml(index: int, section: str, title: str, cards: list[dict], total: int = 10, foot: str = "Equipe 03  •  Trabalho Final Backend  •  C# / ASP.NET Core") -> str:
     shapes = [rect_shape(2, "Fundo", 0, 0, 1280, 720, NAVY, False)]
     shapes.append(rect_shape(3, "Faixa superior", 64, 44, 8, 46, TEAL, False))
     shapes.append(text_shape(4, "Seção", 88, 46, 800, 24, [(section.upper(), 1100, TEAL, True)]))
@@ -139,7 +139,7 @@ def make_slide_xml(index: int, section: str, title: str, cards: list[dict], foot
         next_id += 1
     shapes.append(rect_shape(next_id, "Rodapé linha", 64, 672, 1152, 2, "37516A", False))
     shapes.append(text_shape(next_id + 1, "Rodapé", 64, 684, 1000, 20, [(foot, 900, MUTED, False)]))
-    shapes.append(text_shape(next_id + 2, "Número", 1150, 682, 60, 24, [(f"{index:02d} / 09", 900, TEAL, True)], "r"))
+    shapes.append(text_shape(next_id + 2, "Número", 1150, 682, 60, 24, [(f"{index:02d} / {total:02d}", 900, TEAL, True)], "r"))
     return f'''<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <p:sld xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" xmlns:p="http://schemas.openxmlformats.org/presentationml/2006/main">
  <p:cSld name="Slide {index}"><p:spTree><p:nvGrpSpPr><p:cNvPr id="1" name=""/><p:cNvGrpSpPr/><p:nvPr/></p:nvGrpSpPr><p:grpSpPr><a:xfrm><a:off x="0" y="0"/><a:ext cx="0" cy="0"/><a:chOff x="0" y="0"/><a:chExt cx="0" cy="0"/></a:xfrm></p:grpSpPr>{''.join(shapes)}</p:spTree></p:cSld><p:clrMapOvr><a:masterClrMapping/></p:clrMapOvr></p:sld>'''
@@ -196,6 +196,12 @@ def slides_content() -> list[tuple[str, str, list[dict]]]:
         ("Fechamento", "C# e Node.js resolvem os mesmos fundamentos", [
             {"box": (64, 205, 540, 350), "heading": "COMPARAÇÃO", "lines": ["Express: middleware e rotas por funções", "ASP.NET: Controllers + pipeline", "EF Core ↔ ORM escolhido no Node", "JWT Bearer ↔ middleware JWT"]},
             {"box": (676, 205, 540, 350), "heading": "IDEIA CENTRAL", "lines": ["A ferramenta muda; contrato REST, transação e autorização continuam essenciais.", "Todos contribuem no código e histórico de commits."]},
+        ]),
+        ("Validação", "Evidências dos testes automatizados", [
+            {"box": (64, 205, 540, 360), "heading": "EXECUÇÃO", "lines": ["GitHub Actions • .NET 10", "dotnet test EstoquePedidos.sln", "5 aprovados  •  0 falhos  •  0 ignorados", "Relatório TRX disponível na execução do workflow"]},
+            {"box": (676, 205, 540, 360), "heading": "CENÁRIOS COBERTOS", "lines": ["Sem token em rota protegida → 401", "Criação/leitura autenticada → 201 / 200", "SKU repetido → 409", "Pedido de outro usuário → 403", "Estoque insuficiente preserva saldo → 409"]},
+            {"box": (64, 572, 1152, 84), "heading": "GitHub → Actions → Testes Automatizados", "heading_size": 1500,
+             "lines": [("Os testes HTTP usam API em memória com SQLite; a regra de estoque também é testada no domínio.", 1150, MUTED, False)]},
         ]),
     ]
 

@@ -1,0 +1,36 @@
+name: Testes Automatizados
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  testes:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Baixar o repositório
+        uses: actions/checkout@v4
+
+      - name: Configurar .NET 10
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 10.0.x
+
+      - name: Restaurar dependências
+        run: dotnet restore EstoquePedidos.sln
+
+      - name: Executar testes
+        run: dotnet test EstoquePedidos.sln --no-restore --logger "console;verbosity=normal" --logger "trx;LogFileName=resultados.trx"
+
+      - name: Guardar relatório TRX
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: resultados-testes
+          path: "**/TestResults/*.trx"
+          if-no-files-found: warn
