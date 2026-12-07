@@ -1,0 +1,13 @@
+**/bin/
+**/obj/
+**/__pycache__/
+*.py[cod]
+.env
+*.db
+*.db-shm
+*.db-wal
+.vs/
+.idea/
+TestResults/
+*.user
+*.suo
