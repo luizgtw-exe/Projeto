@@ -2,6 +2,8 @@
 
 Projeto da Equipe 03 para o Trabalho Final de Desenvolvimento Back-end — Unidade Didática VI.
 
+**Integrantes:** Luiz Gato, Gerson Fujimoto, João Pedro e Ana Julia.
+
 **Stack:** C# 14, ASP.NET Core 10, EF Core 10, SQLite, JWT e xUnit. A estrutura separa Controllers, serviços de aplicação, entidades/regras de domínio, repositórios EF Core e middleware de erros. O trabalho usa a stack atribuída ao grupo e não usa Node.js.
 
 ## Requisitos

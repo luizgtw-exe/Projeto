@@ -3,6 +3,8 @@
 **Equipe 03 — API de Controle de Estoque e Pedidos**
 **Stack:** C# / ASP.NET Core 10 / EF Core / SQLite / JWT / xUnit
 
+**Integrantes:** Luiz Gato, Gerson Fujimoto, João Pedro e Ana Julia.
+
 ## Parte A — Comparativo: ASP.NET Core e Node.js/Express
 
 No Express, o desenvolvedor registra middleware e handlers de rota de forma explícita, usando funções JavaScript/TypeScript e escolhendo bibliotecas para validação, autenticação e acesso a dados. No ASP.NET Core, atributos dos Controllers (`[HttpGet]`, `[Authorize]`) e o pipeline de middleware compõem o roteamento e os filtros de segurança. Ambos expõem recursos HTTP, recebem JSON e retornam códigos de status; nesta API, o CRUD de produtos usa GET, POST, PUT e DELETE, com 200, 201 e 204 conforme o resultado. Produtos que já aparecem em pedidos não são removidos, para preservar o histórico. DTOs com validação automática ajudam a manter o contrato de entrada explícito.
